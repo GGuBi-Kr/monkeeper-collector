@@ -1,0 +1,37 @@
+{
+  "slug": "car-recall-status",
+  "name": "자동차 리콜현황",
+  "url": "https://www.car.go.kr/ri/stat/list.do",
+  "category": "car",
+  "lang": [
+    "ko"
+  ],
+  "detected_at": "2026-12-01T09:54:48+00:00",
+  "previous_fetched_at": "2026-11-30T02:42:17+00:00",
+  "type": "content_change",
+  "prices_before": [],
+  "prices_after": [],
+  "prices_added": [],
+  "prices_removed": [],
+  "text_hash_before": "5f6a37f28a4a7f7007fd91d3cc25b9d2d6bc140c20538a197146028f83bca2c2",
+  "text_hash_after": "c9755fb0c63bb52c9f8604f7d9d98f4494ae34d4699198e168b8ed7fa414e22d",
+  "lines_added": [
+    "4570",
+    "[비엠더블유] R 18 등 5차종 - 후진 보조장치 제어 유닛 관련 리콜",
+    "2026-12-01",
+    "조회수 : 218",
+    "조회수 : 1202",
+    "조회수 : 1129",
+    "조회수 : 978",
+    "조회수 : 888"
+  ],
+  "lines_removed": [
+    "4569",
+    "조회수 : 402",
+    "조회수 : 387",
+    "조회수 : 759",
+    "조회수 : 848",
+    "[한국지엠] 트랙스 크로스오버 등 2차종 - 후방 카메라 관련 리콜",
+    "조회수 : 2006"
+  ]
+}
