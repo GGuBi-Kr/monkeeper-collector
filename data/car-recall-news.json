@@ -7,14 +7,14 @@
   "lang": [
     "ko"
   ],
-  "fetched_at": "2026-12-01T09:54:54+00:00",
+  "fetched_at": "2026-12-02T16:47:04+00:00",
   "ok": true,
   "http_status": 200,
   "skipped_reason": null,
   "needs_render": false,
   "title": "자동차리콜센터",
   "text_len": 5155,
-  "text_hash": "390b4e7d03ad4054e154ee53cba46b98718730900497456776d8e076ae901234",
+  "text_hash": "c0fadd3cf2d714080c004f3d108503fad48c3755cdf3358e4ce23873789779fb",
   "prices": [],
   "crawl_delay": null
 }
