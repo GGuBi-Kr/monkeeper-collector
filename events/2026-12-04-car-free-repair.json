@@ -1,0 +1,41 @@
+{
+  "slug": "car-free-repair",
+  "name": "무상점검·수리",
+  "url": "https://www.car.go.kr/ri/grts/list.do",
+  "category": "car",
+  "lang": [
+    "ko"
+  ],
+  "detected_at": "2026-12-04T10:38:39+00:00",
+  "previous_fetched_at": "2026-12-03T20:59:00+00:00",
+  "type": "content_change",
+  "prices_before": [],
+  "prices_after": [],
+  "prices_added": [],
+  "prices_removed": [],
+  "text_hash_before": "f50caf2cd82d46637d0dd614509931677d8889532017de6bf4559da6b913ab6e",
+  "text_hash_after": "b76840e960a755d2c74b769756ecfe0ff03cb5d27d035dee2664028c0af7c52f",
+  "lines_added": [
+    "4206",
+    "1/842",
+    "[람보르기니] Temerario - 변속제어장치(TCU) 관련 무상수리",
+    "2026-12-04",
+    "조회수 : 14",
+    "조회수 : 192",
+    "조회수 : 60",
+    "조회수 : 289",
+    "조회수 : 218",
+    "842"
+  ],
+  "lines_removed": [
+    "4205",
+    "1/841",
+    "조회수 : 75",
+    "조회수 : 17",
+    "조회수 : 189",
+    "조회수 : 125",
+    "[제네시스] GV80 - 휠 어셈블리 관련 무상수리",
+    "조회수 : 125",
+    "841"
+  ]
+}
