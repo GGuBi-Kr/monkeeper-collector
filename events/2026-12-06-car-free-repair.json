@@ -1,0 +1,32 @@
+{
+  "slug": "car-free-repair",
+  "name": "무상점검·수리",
+  "url": "https://www.car.go.kr/ri/grts/list.do",
+  "category": "car",
+  "lang": [
+    "ko"
+  ],
+  "detected_at": "2026-12-06T02:18:59+00:00",
+  "previous_fetched_at": "2026-12-05T02:53:22+00:00",
+  "type": "content_change",
+  "prices_before": [],
+  "prices_after": [],
+  "prices_added": [],
+  "prices_removed": [],
+  "text_hash_before": "c8f7267fbae580371af93a561f8216f987c089b15f5fcc631e99cbe22dd5ca56",
+  "text_hash_after": "6ee41d5f18acdb9dbf1a90250eafe70a016fdb9d00fdbccbeac2430c71037d1c",
+  "lines_added": [
+    "조회수 : 55",
+    "조회수 : 253",
+    "조회수 : 78",
+    "조회수 : 350",
+    "조회수 : 258"
+  ],
+  "lines_removed": [
+    "조회수 : 40",
+    "조회수 : 211",
+    "조회수 : 70",
+    "조회수 : 315",
+    "조회수 : 238"
+  ]
+}
