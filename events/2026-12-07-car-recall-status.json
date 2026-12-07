@@ -1,0 +1,41 @@
+{
+  "slug": "car-recall-status",
+  "name": "자동차 리콜현황",
+  "url": "https://www.car.go.kr/ri/stat/list.do",
+  "category": "car",
+  "lang": [
+    "ko"
+  ],
+  "detected_at": "2026-12-07T02:31:00+00:00",
+  "previous_fetched_at": "2026-12-06T02:18:50+00:00",
+  "type": "content_change",
+  "prices_before": [],
+  "prices_after": [],
+  "prices_added": [],
+  "prices_removed": [],
+  "text_hash_before": "335b11e4bde87baf3fe43427028b5eb9e04a110ab379b04d4191fd1cc6a2c387",
+  "text_hash_after": "0a730a6aed752af84796142476caa58a2a085fed11e1a82ef9e4d82bbcfba256",
+  "lines_added": [
+    "4576",
+    "1/916",
+    "조회수 : 356",
+    "조회수 : 270",
+    "[벤틀리] 컨티넨탈 GT 등 2차종 - 앞 좌석 버클 관련 리콜",
+    "2026-12-07",
+    "조회수 : 103",
+    "조회수 : 794",
+    "조회수 : 942",
+    "916"
+  ],
+  "lines_removed": [
+    "4575",
+    "1/915",
+    "조회수 : 289",
+    "조회수 : 214",
+    "조회수 : 675",
+    "조회수 : 782",
+    "[현대] 포터2 일렉트릭 - 전동식조향장치(MDPS) 관련 리콜",
+    "조회수 : 1060",
+    "915"
+  ]
+}
