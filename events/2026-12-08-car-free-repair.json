@@ -1,0 +1,45 @@
+{
+  "slug": "car-free-repair",
+  "name": "무상점검·수리",
+  "url": "https://www.car.go.kr/ri/grts/list.do",
+  "category": "car",
+  "lang": [
+    "ko"
+  ],
+  "detected_at": "2026-12-08T07:05:44+00:00",
+  "previous_fetched_at": "2026-12-07T02:31:10+00:00",
+  "type": "content_change",
+  "prices_before": [],
+  "prices_after": [],
+  "prices_added": [],
+  "prices_removed": [],
+  "text_hash_before": "5824f9ed9a2b9a5e95f9950f3d7ac8cb3fae73df02f7dec11bc30ef5c8d7f06d",
+  "text_hash_after": "73cbeaa2a9473785171a7a4276601cd9c2a08635d06ba98d22c691c0b976b470",
+  "lines_added": [
+    "4209",
+    "[재규어랜드로버] 디펜더 90 D250 등 2차종 - 엔진오일 및 엔진오일 필터 관련 무상수리",
+    "2026-12-07",
+    "조회수 : 45",
+    "[벤츠] E 200 AV 등 4차종 - 타이어 관련 무상수리",
+    "2026-12-07",
+    "조회수 : 108",
+    "[기아] 니로 - 무선 충전 유닛 (WPC, Wireless Power Charger) 관련 무상수리",
+    "2026-12-07",
+    "조회수 : 77",
+    "조회수 : 106",
+    "조회수 : 394"
+  ],
+  "lines_removed": [
+    "4206",
+    "조회수 : 85",
+    "조회수 : 315",
+    "[KGM커머셜] E-화이버드 등 4차종 - 조향력 보조 구동모터 제어 소프트웨어 관련 무상수리",
+    "조회수 : 90",
+    "[현대] 쏘나타 하이브리드 - 엔진제어장치(ECU) 관련 무상수리",
+    "2026-12-02",
+    "조회수 : 402",
+    "[현대] 투싼 하이브리드 - 공조 제어기(ATCU) 관련 무상수리",
+    "2026-12-02",
+    "조회수 : 305"
+  ]
+}

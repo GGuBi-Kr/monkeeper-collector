@@ -1,0 +1,37 @@
+{
+  "slug": "car-recall-status",
+  "name": "자동차 리콜현황",
+  "url": "https://www.car.go.kr/ri/stat/list.do",
+  "category": "car",
+  "lang": [
+    "ko"
+  ],
+  "detected_at": "2026-12-08T07:05:34+00:00",
+  "previous_fetched_at": "2026-12-07T02:31:00+00:00",
+  "type": "content_change",
+  "prices_before": [],
+  "prices_after": [],
+  "prices_added": [],
+  "prices_removed": [],
+  "text_hash_before": "0a730a6aed752af84796142476caa58a2a085fed11e1a82ef9e4d82bbcfba256",
+  "text_hash_after": "9dff7c7c1759622e5c2143bbdae6527e6797ba59122374ff58386f5bb5ee6211",
+  "lines_added": [
+    "4578",
+    "[혼다] PILOT - 전동식 파워 스티어링 기어박스 관련 리콜",
+    "2027-01-25",
+    "조회수 : 149",
+    "조회수 : 485",
+    "조회수 : 351",
+    "조회수 : 203",
+    "조회수 : 919"
+  ],
+  "lines_removed": [
+    "4576",
+    "조회수 : 356",
+    "조회수 : 270",
+    "조회수 : 103",
+    "조회수 : 794",
+    "[기아] 봉고3 EV -  전동식 조향장치(MDPS) 관련 리콜",
+    "조회수 : 942"
+  ]
+}
