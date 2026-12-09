@@ -1,0 +1,46 @@
+{
+  "slug": "car-free-repair",
+  "name": "무상점검·수리",
+  "url": "https://www.car.go.kr/ri/grts/list.do",
+  "category": "car",
+  "lang": [
+    "ko"
+  ],
+  "detected_at": "2026-12-09T05:40:00+00:00",
+  "previous_fetched_at": "2026-12-08T07:05:44+00:00",
+  "type": "content_change",
+  "prices_before": [],
+  "prices_after": [],
+  "prices_added": [],
+  "prices_removed": [],
+  "text_hash_before": "73cbeaa2a9473785171a7a4276601cd9c2a08635d06ba98d22c691c0b976b470",
+  "text_hash_after": "b7449e564a677a1b51c744275defcdfce2fe0ff03ddc7957aa627f6ac18f6737",
+  "lines_added": [
+    "4211",
+    "1/843",
+    "[기아] 쏘렌토 - 엔진 인테이크 호스 관련 무상수리",
+    "2026-12-09",
+    "조회수 : 3",
+    "[로터스카스] Eletre 등 2차종 - 퓨즈/릴레이 관련 무상수리",
+    "2026-12-09",
+    "조회수 : 1",
+    "조회수 : 81",
+    "조회수 : 453",
+    "조회수 : 146",
+    "843"
+  ],
+  "lines_removed": [
+    "4209",
+    "1/842",
+    "조회수 : 45",
+    "조회수 : 108",
+    "조회수 : 77",
+    "[람보르기니] Temerario - 변속제어장치(TCU) 관련 무상수리",
+    "2026-12-04",
+    "조회수 : 106",
+    "[현대] 투싼 - 차량자세제어장치(ESC) 관련 무상수리",
+    "2026-12-03",
+    "조회수 : 394",
+    "842"
+  ]
+}

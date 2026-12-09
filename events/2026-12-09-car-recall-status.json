@@ -1,0 +1,38 @@
+{
+  "slug": "car-recall-status",
+  "name": "자동차 리콜현황",
+  "url": "https://www.car.go.kr/ri/stat/list.do",
+  "category": "car",
+  "lang": [
+    "ko"
+  ],
+  "detected_at": "2026-12-09T05:39:50+00:00",
+  "previous_fetched_at": "2026-12-08T07:05:34+00:00",
+  "type": "content_change",
+  "prices_before": [],
+  "prices_after": [],
+  "prices_added": [],
+  "prices_removed": [],
+  "text_hash_before": "9dff7c7c1759622e5c2143bbdae6527e6797ba59122374ff58386f5bb5ee6211",
+  "text_hash_after": "2b7b62e68fbb40726cf439f436f309b865285777577039de121903af09e3989e",
+  "lines_added": [
+    "4579",
+    "조회수 : 253",
+    "[재규어랜드로버] 더 뉴 레인지로버 스포츠 P635 SV - 리어 서브프레임 관련 리콜",
+    "2026-12-09",
+    "조회수 : 142",
+    "조회수 : 523",
+    "조회수 : 386",
+    "조회수 : 239"
+  ],
+  "lines_removed": [
+    "4578",
+    "조회수 : 149",
+    "조회수 : 485",
+    "조회수 : 351",
+    "조회수 : 203",
+    "[케이지모빌리티] 무쏘EV 등 3차종 - 휠 너트 관련 리콜",
+    "2026-12-04",
+    "조회수 : 919"
+  ]
+}
