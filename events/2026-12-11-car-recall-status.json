@@ -1,0 +1,40 @@
+{
+  "slug": "car-recall-status",
+  "name": "자동차 리콜현황",
+  "url": "https://www.car.go.kr/ri/stat/list.do",
+  "category": "car",
+  "lang": [
+    "ko"
+  ],
+  "detected_at": "2026-12-11T10:53:44+00:00",
+  "previous_fetched_at": "2026-12-10T09:31:11+00:00",
+  "type": "content_change",
+  "prices_before": [],
+  "prices_after": [],
+  "prices_added": [],
+  "prices_removed": [],
+  "text_hash_before": "75ffbc828a6fed9d1842a80fd43a795b47d50eb7d2f924e48729abf69fdbe5b5",
+  "text_hash_after": "f5bd25bb00edd5f790595eed98767a8e2b0d60d54c2615608f411ff8f924b288",
+  "lines_added": [
+    "4585",
+    "조회수 : 335",
+    "조회수 : 378",
+    "[포르쉐] 911 카레라 4 GTS 등 12차종 - 스티어링 휠 내부 배선 관련 리콜",
+    "2027-01-11",
+    "조회수 : 42",
+    "[이엠코리아] 에픽시티 등 2차종 - ABS고장자동표시기 관련 리콜",
+    "2026-12-14",
+    "조회수 : 158",
+    "조회수 : 455"
+  ],
+  "lines_removed": [
+    "4583",
+    "조회수 : 214",
+    "조회수 : 314",
+    "조회수 : 252",
+    "[에프엘오토] Explorer - 캠축 롤러 핑거 팔로워 관련 리콜",
+    "조회수 : 129",
+    "[에프엘오토] Navigator - 2열 터치스크린으로 조작하는 1열 조수석 '쇼퍼 모드' 기능 관련 리콜",
+    "조회수 : 129"
+  ]
+}
