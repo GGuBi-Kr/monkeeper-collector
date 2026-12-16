@@ -1,0 +1,41 @@
+{
+  "slug": "car-free-repair",
+  "name": "무상점검·수리",
+  "url": "https://www.car.go.kr/ri/grts/list.do",
+  "category": "car",
+  "lang": [
+    "ko"
+  ],
+  "detected_at": "2026-12-16T09:29:44+00:00",
+  "previous_fetched_at": "2026-12-15T15:24:10+00:00",
+  "type": "content_change",
+  "prices_before": [],
+  "prices_after": [],
+  "prices_added": [],
+  "prices_removed": [],
+  "text_hash_before": "1f164fbe639276d890f034904503710374347e5ce81a52f7d9ed21591f575276",
+  "text_hash_after": "035fef627abee7e3d2b6ffdf3f69ad2e37d32ee5dcf55c4a6f18f88acdbe830a",
+  "lines_added": [
+    "4218",
+    "[현대] 아반떼 - 빌트인캠 관련 무상수리",
+    "2026-12-16",
+    "조회수 : 31",
+    "[기아] 타스만 - 빌트인 캠 카메라 관련 무상수리",
+    "2026-12-16",
+    "조회수 : 22",
+    "조회수 : 316",
+    "조회수 : 97",
+    "조회수 : 189"
+  ],
+  "lines_removed": [
+    "4216",
+    "조회수 : 108",
+    "조회수 : 24",
+    "조회수 : 47",
+    "[기아] 카니발 등 2차종 - 전원 분배 제어장치(PDC) 관련 무상수리",
+    "조회수 : 59",
+    "[기아] 카니발 - 에어백 제어기 관련 무상수리",
+    "2026-12-11",
+    "조회수 : 445"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "slug": "car-recall-status",
+  "name": "자동차 리콜현황",
+  "url": "https://www.car.go.kr/ri/stat/list.do",
+  "category": "car",
+  "lang": [
+    "ko"
+  ],
+  "detected_at": "2026-12-16T09:29:34+00:00",
+  "previous_fetched_at": "2026-12-15T15:24:00+00:00",
+  "type": "content_change",
+  "prices_before": [],
+  "prices_after": [],
+  "prices_added": [],
+  "prices_removed": [],
+  "text_hash_before": "667862694d10ecdb9aa4bbc4863960eae9575cc361b3275c754597331ddbf8c2",
+  "text_hash_after": "54bd5e66e75f85fd91888a2ea1e52ad9627fe0e2e97847e3d2b0b200e8eba4b3",
+  "lines_added": [
+    "조회수 : 655",
+    "조회수 : 600",
+    "조회수 : 375",
+    "조회수 : 490",
+    "조회수 : 940"
+  ],
+  "lines_removed": [
+    "조회수 : 574",
+    "조회수 : 554",
+    "조회수 : 319",
+    "조회수 : 431",
+    "조회수 : 847"
+  ]
+}
