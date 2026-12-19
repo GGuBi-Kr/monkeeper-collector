@@ -1,0 +1,28 @@
+{
+  "slug": "car-recall-news",
+  "name": "리콜 보도자료",
+  "url": "https://www.car.go.kr/sd/newsDta/list.do",
+  "category": "car",
+  "lang": [
+    "ko"
+  ],
+  "detected_at": "2026-12-19T00:27:10+00:00",
+  "previous_fetched_at": "2026-12-18T00:30:46+00:00",
+  "type": "content_change",
+  "prices_before": [],
+  "prices_after": [],
+  "prices_added": [],
+  "prices_removed": [],
+  "text_hash_before": "0a368178fd01ed107fcba05b6bcecf9757ef6deaa5a72c86da14624bf8943cbc",
+  "text_hash_after": "1caa1a35766f0903c001f1fbf357c5b39a56664bdc9b1c98de5e1141f4970f5e",
+  "lines_added": [
+    "조회수 : 203",
+    "조회수 : 1946",
+    "조회수 : 513"
+  ],
+  "lines_removed": [
+    "조회수 : 184",
+    "조회수 : 1945",
+    "조회수 : 512"
+  ]
+}

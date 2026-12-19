@@ -1,0 +1,45 @@
+{
+  "slug": "car-free-repair",
+  "name": "무상점검·수리",
+  "url": "https://www.car.go.kr/ri/grts/list.do",
+  "category": "car",
+  "lang": [
+    "ko"
+  ],
+  "detected_at": "2026-12-19T00:27:13+00:00",
+  "previous_fetched_at": "2026-12-18T00:30:49+00:00",
+  "type": "content_change",
+  "prices_before": [],
+  "prices_after": [],
+  "prices_added": [],
+  "prices_removed": [],
+  "text_hash_before": "1798040eb57ed31ea4e70a81f6fb0def8e084b1e1dc69cdfe27d333cdb046a01",
+  "text_hash_after": "b322523c56a41c77a42ab02258f222b0b1e42dcfc8f0f85008ff3804aec7c2f9",
+  "lines_added": [
+    "4224",
+    "[에프엘오토] Continental - 외부 전자식 도어 핸들 관련 무상수리",
+    "2026-12-18",
+    "조회수 : 116",
+    "[현대] 일렉시티 등 3차종 - 수소전기차 제어 장치(FCU, VCU, HMU) 관련 무상수리",
+    "2026-12-18",
+    "조회수 : 109",
+    "[비엠더블유] R 1300 GS 등 2차종 - 섀시 모듈 관련 무상수리",
+    "2026-12-18",
+    "조회수 : 91",
+    "조회수 : 234",
+    "조회수 : 174"
+  ],
+  "lines_removed": [
+    "4221",
+    "조회수 : 134",
+    "조회수 : 124",
+    "[비엠더블유] BMW 523d 등 2차종 - V 벨트 관련 무상수리",
+    "조회수 : 125",
+    "[현대] 아반떼 - 빌트인캠 관련 무상수리",
+    "2026-12-16",
+    "조회수 : 264",
+    "[기아] 타스만 - 빌트인 캠 카메라 관련 무상수리",
+    "2026-12-16",
+    "조회수 : 189"
+  ]
+}
