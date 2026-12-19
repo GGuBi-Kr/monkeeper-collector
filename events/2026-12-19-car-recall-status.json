@@ -6,36 +6,27 @@
   "lang": [
     "ko"
   ],
-  "detected_at": "2026-12-19T00:27:03+00:00",
-  "previous_fetched_at": "2026-12-18T00:30:39+00:00",
+  "detected_at": "2026-12-19T23:51:17+00:00",
+  "previous_fetched_at": "2026-12-19T00:27:03+00:00",
   "type": "content_change",
   "prices_before": [],
   "prices_after": [],
   "prices_added": [],
   "prices_removed": [],
-  "text_hash_before": "a0a6b0c070e53239b1aaad236b43ddfc10aab678b6a84336eaa489594087a70a",
-  "text_hash_after": "c5a4cde25a818d41a0fbf009bd2b0ce27b65d73cd681ddb71d1f27054013ec4c",
+  "text_hash_before": "c5a4cde25a818d41a0fbf009bd2b0ce27b65d73cd681ddb71d1f27054013ec4c",
+  "text_hash_after": "24d3f4a20f90ac9e65c910286ec7ae5c8eaf1b1448a4b25ad31277fbce13e0de",
   "lines_added": [
-    "4591",
-    "1/919",
+    "조회수 : 941",
+    "조회수 : 804",
+    "조회수 : 611",
+    "조회수 : 246",
+    "조회수 : 473"
+  ],
+  "lines_removed": [
     "조회수 : 880",
     "조회수 : 767",
     "조회수 : 571",
-    "[스텔란티스] 508 등 2차종 - 인포테인먼트 시스템 관련 리콜",
-    "2026-12-22",
     "조회수 : 163",
-    "조회수 : 378",
-    "919"
-  ],
-  "lines_removed": [
-    "4590",
-    "1/918",
-    "조회수 : 787",
-    "조회수 : 701",
-    "조회수 : 486",
-    "조회수 : 166",
-    "[비엠더블유] BMW 420i 등 2차종 - 실내 후방 거울 관련 리콜",
-    "조회수 : 145",
-    "918"
+    "조회수 : 378"
   ]
 }
